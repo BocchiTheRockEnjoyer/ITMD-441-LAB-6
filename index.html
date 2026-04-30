@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lab 6 - Sunrise Sunset</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header id="headerBox">
+        <h1>Sunrise Sunset Dashboard</h1>
+    </header>
+    <main>
+        <div id="search">
+            <label for="dropdown">Find Information:</label>
+            <select id="dropdown" onchange="getData()">
+                <option value="none">-- Choose a Destination --</option>
+                <option value="34.052,-118.244">Los Angeles, USA</option>
+                <option value="41.878,-87.630">Chicago, USA</option>
+                <option value="51.507,-0.128">London, UK</option>
+                <option value="59.914,10.752">Oslo, Norway</option>
+                <option value="19.076,72.878">Mumbai, India</option>
+                <option value="39.904,116.407">Beijing, China</option>
+                <option value="35.690,139.692">Tokyo, Japan</option>
+                <option value="48.857,2.352">Paris, France</option>
+                <option value="-33.869,151.209">Sydney, Australia</option>
+                <option value="-23.551,-46.633">São Paulo, Brazil</option>
+            </select>
+            <div id="errorText"></div>
+        </div>
+
+        <div id="flexContainer">
+            <section id="boxToday" class="infoBox">
+                <h2>Today's Report</h2>
+                <p id="waitText1" class="placeholderText">Choose a destination!</p>
+                    <div id="dataToday" class="resultsArea" style="display: none;">
+                    <div class="data-row"><i class="fa-solid fa-sun"></i> <b>Sunrise:</b> <span id="sun1"></span></div>
+                    <div class="data-row"><i class="fa-solid fa-moon"></i> <b>Sunset:</b> <span id="set1"></span></div>
+                    <div class="data-row"><i class="fa-solid fa-cloud-sun"></i> <b>Dawn:</b> <span id="dawn1"></span></div>
+                    <div class="data-row"><i class="fa-solid fa-cloud-moon"></i> <b>Dusk:</b> <span id="dusk1"></span></div>
+                    <div class="data-row"><i class="fa-solid fa-hourglass-half"></i> <b>Day Length:</b> <span id="len1"></span></div>
+                    <div class="data-row"><i class="fa-solid fa-location-crosshairs"></i> <b>Solar Noon:</b> <span id="noon1"></span></div>
+                    <div class="data-row"><i class="fa-solid fa-globe"></i> <b>Time Zone:</b> <span id="zone1"></span></div>
+                </div>
+            </section>
+
+            <section id="boxTomorrow" class="infoBox">
+                <h2>Tomorrow's Report</h2>
+                <p id="waitText2" class="placeholderText">Choose a destination!</p>
+                    <div id="dataTomorrow" class="resultsArea" style="display: none;">
+                    <div class="data-row"><i class="fa-solid fa-sun"></i> <b>Sunrise:</b> <span id="sun2"></span></div>
+                    <div class="data-row"><i class="fa-solid fa-moon"></i> <b>Sunset:</b> <span id="set2"></span></div>
+                    <div class="data-row"><i class="fa-solid fa-cloud-sun"></i> <b>Dawn:</b> <span id="dawn2"></span></div>
+                    <div class="data-row"><i class="fa-solid fa-cloud-moon"></i> <b>Dusk:</b> <span id="dusk2"></span></div>
+                    <div class="data-row"><i class="fa-solid fa-hourglass-half"></i> <b>Day Length:</b> <span id="len2"></span></div>
+                    <div class="data-row"><i class="fa-solid fa-location-crosshairs"></i> <b>Solar Noon:</b> <span id="noon2"></span></div>
+                    <div class="data-row"><i class="fa-solid fa-globe"></i> <b>Time Zone:</b> <span id="zone2"></span></div>
+                </div>
+            </section>
+        </div>
+    </main>
+    <footer id="footer">
+    <p>Developed by Ronal Rajesh - ITMD 441</p>
+    <p>Data provided by <a href="https://sunrisesunset.io/" target="_blank">SunriseSunset.io API</a></p>
+</footer>
+</body>
+</html>
